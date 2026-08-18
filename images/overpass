@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-08-04T12:43:21Z"/>
+
+  <bounds minlat="28.1590000" minlon="73.5150000" maxlat="31.3860000" maxlon="79.9860000"/>
+
+<remark> runtime error: Query ran out of memory in "recurse" at line 1. It would need at least 517 MB of RAM to continue. </remark>
+
+</osm>
